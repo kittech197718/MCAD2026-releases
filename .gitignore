@@ -1,0 +1,16 @@
+# Binary-only distribution repo. NEVER commit source or large binaries here.
+# Installers are uploaded as GitHub Release ASSETS, not committed to git.
+
+# Guard: block any source that might get copied in by mistake
+*.py
+*.pyc
+src/
+CODEX-MCAD/
+.venv/
+
+# Installers / large artifacts (upload as Release assets instead)
+*.exe
+*.msi
+*.zip
+build_nuitka/
+release/
