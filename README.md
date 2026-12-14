@@ -1,35 +1,26 @@
-# MCAD2026 — Releases
+# MET CAD releases — MCAD2026 and MECHCAD
 
-Official installer distribution for **MCAD2026**, a professional 2D CAD drafting
-application (DWG/DXF) by **MET Mechatronics Designed Co.,Ltd.**
+Official installer distribution for **MCAD2026** (2D CAD, DWG/DXF) and **MECHCAD** (3D parametric
+CAD/CAM) by **MET Mechatronics Designed Co.,Ltd.**
 
-> This repository hosts **installers only** — no source code. The shipped
-> `MCAD2026.exe` is a natively compiled binary (no Python source inside).
+> This repository hosts **installers only** — no source code. Installers are attached to the
+> [Releases](../../releases); the same signed files are served from https://www.mechdesigned.com/.
 
 ## Install
 
-### Option A — winget (recommended, no security warning)
-
 ```
 winget install MET.MCAD2026
+winget install MET.MECHCAD
 ```
 
-### Option B — direct download
+Or download the setup from the latest release of each product and run it.
 
-1. Download `MCAD2026-Setup-2026.exe` from the latest
-   [Release](../../releases/latest).
-2. (First time on a MET-commissioned machine, to remove the "Unknown publisher"
-   warning) download `MET-CodeSigning.cer` + `install_MET_cert.cmd` and run
-   `install_MET_cert.cmd` **as administrator** once — Windows will then show
-   "MET Mechatronics Designed Co.,Ltd." as the verified publisher.
-3. Run the setup.
+## Verify
 
-## Verify signature
-
-The installer is Authenticode-signed by
+Each release lists the installer's SHA-256. Installers are Authenticode-signed by
 `MET Mechatronics Designed Co.,Ltd. (C=TH)` and timestamped.
 
 ## License
 
-Proprietary. Copyright (c) 2026 MET Mechatronics Designed Co.,Ltd. All rights
-reserved. The installer is provided for licensed use only.
+Proprietary. Copyright (c) 2026 MET Mechatronics Designed Co.,Ltd. All rights reserved.
+Free trial and licences: https://www.mechdesigned.com/
